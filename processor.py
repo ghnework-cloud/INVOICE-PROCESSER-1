@@ -101,16 +101,25 @@ RULES = [
     ("18 STEEL CLIPS", ["18 clips", "18pc", "b0dr26c6yj", "clip 18",
                         "cloth clips", "18 clip"],                               ["caustic", "koyla", "gasket", "battery", "courier", "36 pc", "36pc"]),
 
+    # Pigeon Favourite 3L rubber gasket - pen code "Single 7"
+    ("SINGLE 7",   ["b0hqcdqbgb", "( single 7 )", "single 7",
+                    "compatible for pigeon favourite aluminium"],               ["silicon", "silicone", "butterfly", "prestige", "vinod", "stahl", "caustic"]),
+
     # Gaskets - Pigeon rubber (77)
     ("77",         ["piigeon", "persitge 77", "b0f9vlrwcs",
-                    "pigeon alluminium", "pigeon aluminium"],                    ["silicon", "silicone", "prestige triply", "vinod", "stahl"]),
+                    "pigeon alluminium", "pigeon aluminium",
+                    "outer lid rubber gasket compatible for 3 litre vinod stainless",
+                    "rubber gasket compatible for 3 litre"],                    ["silicon", "silicone", "prestige triply", "vinod", "stahl"]),
 
     # Silicon 777 - Pigeon silicon OR generic silicon OR Stahl
     # SILICON 77 - Pigeon silicon AND Stahl silicone gasket
-    ("STAHL 5L",     ["b0gd6gn8q4", "b0gd6k9hns", "b0gd679qk1", "stah 5ltr", "stahl steel cooker perfect fit, (only for stahlcooker) (5 liter)",
-                       "only for stahlcooker) (5 liter"],                       ["3 liter", "3ltr", "butterfly", "prestige", "pigeon", "caustic"]),
+    ("STAHL 1.5L",   ["b0gd6k9hns", "stahl steel cooker perfect fit, (only for stahlcooker) (1.5 liter)",
+                       "only for stahlcooker) (1.5 liter", "stahl 1.5", "stahlcooker) ( 1.5 liter",
+                       "stahl steel cooker 1.5"],                                ["3 liter", "3ltr", "5 liter", "5ltr", "butterfly", "prestige", "pigeon", "caustic"]),
+    ("STAHL 5L",     ["b0gd6gn8q4", "stah 5ltr", "stahl steel cooker perfect fit, (only for stahlcooker) (5 liter)",
+                       "only for stahlcooker) (5 liter"],                       ["1.5 liter", "1.5ltr", "3 liter", "3ltr", "butterfly", "prestige", "pigeon", "caustic"]),
     ("STAHL 3L",     ["b0gd6qy5yp", "stah 3ltr", "stahl steel cooker perfect fit, (only for stahlcooker) (3 liter)",
-                       "only for stahlcooker) (3 liter", "stahl steel cooker 3"],["5 liter", "5ltr", "butterfly", "prestige", "pigeon", "caustic"]),
+                       "only for stahlcooker) (3 liter", "stahl steel cooker 3"],["1.5 liter", "1.5ltr", "5 liter", "5ltr", "butterfly", "prestige", "pigeon", "caustic"]),
     ("SILICON 77",  ["b0gbvl1l8w", "b0h2vfhrj2", "silicon 77 )", "only for pigeon aluminium",
                      "silicon 77 )", "silicon 77",
                      "pigeon aluminium pressure cooker"],                                    ["butterfly", "prestige triply", "svachh outer lid", "vinod",
@@ -178,7 +187,7 @@ RULES = [
     ("777",        ["popular", "rubber gasket", "outer lid rubber",
                     "butterfly standard", "butteerfly standard",
                     "hawkiins", "7.5 litre",
-                    "butterfly 10liter", "prestige 777"],                        ["silicon", "silicone", "pigeon", "piigeon", "b0f9vlrwcs", "prestige triply", "stahl", "b0f9vk3dby"]),
+                    "butterfly 10liter", "prestige 777"],                        ["silicon", "silicone", "pigeon", "piigeon", "b0f9vlrwcs", "prestige triply", "stahl", "b0f9vk3dby", "marlex"]),
 
     # Vinod gaskets
     ("HANDI VINOD 3.5L", ["b0g71y9s7l", "handi vinod 3.5 ltr",
@@ -195,11 +204,11 @@ RULES = [
                            "handi vinod 2.5ltr", "vinod handi 2.5",
                            "2.5 liter vinod"],                                  ["butterfly", "pigeon", "popular", "caustic",
                                                                                   "3 litre", "vibrantangan", "dhoop", "coal", "1.5"]),
-    ("VINOD 3L",   ["vinod stainless", "vinod 3 litre", "b0f8lgj2hn",
+    ("BLUE VINOD 3L",   ["vinod stainless", "vinod 3 litre", "b0f8lgj2hn",
                     "silicon outer lid rubber gasket compatible for 3 litre vinod",
                     "b0h1f7pfzg", "blue vinod 3ltr"],                            ["butterfly", "pigeon", "popular", "caustic",
                                                                                   "handi", "vibrantangan", "dhoop", "coal"]),
-    ("VINOD 5L",   ["b0g5z9f4f2", "blue vinod 5", "vinod 5l",
+    ("BLUE VINOD 5L",   ["b0g5z9f4f2", "blue vinod 5", "vinod 5l",
                     "stainless steel outer lid pressure cooker 5", "vinod stainless steel pressure cooker, 5l",
                     "only for steel cooker", "blue vinod 5 ltr"],               ["butterfly", "pigeon", "popular", "caustic",
                                                                                   "handi", "3 litre", "3l", "vibrantangan", "dhoop", "coal"]),
@@ -298,8 +307,12 @@ RULES = [
                           "18 x 23)"],                                           ["tsb", "nsb", "myn", "flipkart", "flip-kart"]),
     ("S- 18x23 = PC", ["e4-g9bh", "(50, 18 x 23)", "e4-g9bh-btz"],             ["tsb", "nsb", "myn", "flipkart", "flip-kart", "b0drzz46s8"]),
 
+    ("MARLEX 3L",      ["b0fxy1h2r6", "marlex 3 litre", "marlex 3ltr",
+                        "marlex 3ltr", "compatible for marlex 3 litre",
+                        "marlex 3 liter"],                                       ["caustic", "battery", "courier", "bungee", "11ltr", "13.5", "16ltr"]),
     ("MARLEX 11 LTR",  ["marlex", "replacement gasket seal for marlex",
-                       "11ltr", "13.5 ltr", "16ltr", "marlex size"],            ["caustic", "battery", "courier", "bungee"]),
+                       "11ltr", "13.5 ltr", "16ltr", "marlex size"],            ["caustic", "battery", "courier", "bungee", "3 litre", "3ltr", "3 liter",
+                                                                                  "b0fxy1h2r6"]),
 
     # Batteries — 27A and 23A are different products, separate codes
     ("27 A = 2PC",    ["b0fd7m5vb4", "27a 2pc_n", "27a, 2 pack",
@@ -370,6 +383,9 @@ RULES = [
                        
                        "cmos batteries"],                                         ["lr1130", "sr416", "sr936", "lr44", "27a_alkaline",
                                                                                    "1632", "1616", "2430", "caustic", "gasket", "courier"]),
+    ("2430 = 1PC",    ["cr2430 _1b", "cr2430_1", "2430 1pc", "cr2430, 1 pack",
+                       "lithium coin 2430 1"],                                   ["lr1130", "sr416", "sr936", "lr44", "27a_alkaline",
+                                                                                   "1632", "caustic", "gasket", "courier", "2 pack", "2pc", "_2b"]),
     ("2430 = 2PC",    ["cr2430", "cr-2430", "b0f9vlj6zn",
                        "cr2430 3v lithium"],                                     ["lr1130", "sr416", "sr936", "lr44", "27a_alkaline",
                                                                                    "1632", "caustic", "gasket", "courier"]),
@@ -609,6 +625,34 @@ RULES = [
 ]
 
 
+# ASIN -> product code (exact, from Ramla's pen corrections). Checked before RULES.
+ASIN_OVERRIDE = {
+    "b0dp7mzpsk": "S- 6.5x9 = 100PC",
+    "b0dp7mlgzg": "S- 6.5x8 = 100PC",
+    "b0hfbs6tg6": "MY 17x21",
+    "b0f6ys813z": "621 = 3PC",
+    "b0f895whgd": "621 = 5PC",
+    "b0f9kp821m": "K-50",
+    "b0ffmckn1y": "YELLOW - 50",
+    "b0ffm81nhq": "YELLOW - 30",
+    "b0hq8s2w4f": "SILICON VINOD 5L",
+    "b0fyq1n6lh": "927 = 2PC",
+    "b0dphctwz3": "LR41 = 25PC",
+    "b0dphfm1qg": "LR41 = 100PC",
+    "b0f843zyh9": "AJO 10x12",
+    "b0dnt5vvs7": "FLIPKART TAPE - 6PC",
+    "b0drzy8j26": "S- 8x12 = PC",
+    "b0hqcdjj5q": "BLUE VINOD 3L",
+    "b0hq8nqmtf": "BLUE VINOD 3L",
+    "b0hqcv6k1s": "BLUE VINOD 5L",
+    "b0hqclmpy3": "HAWKIN SMALL",
+    "b0gd679qk1": "SILICON PP2&3",
+    "b0hqcdqbgb": "SINGLE 7",
+    "b0gd6k9hns": "STAHL 1.5L",
+    "b0fxy1h2r6": "MARLEX 3L",
+}
+
+
 def auto_classify(inv_num, text):
     """
     Classify product code using rules.
@@ -617,6 +661,10 @@ def auto_classify(inv_num, text):
     """
     tl = text.lower()
     matches = []
+
+    for _asin, _code in ASIN_OVERRIDE.items():
+        if _asin in tl:
+            return (_code, "HIGH", f"ASIN override: {_asin}")
 
     for (code, must_have_any, must_not_have) in RULES:
         # Check at least one must_have keyword present
@@ -767,7 +815,7 @@ def double_check(groups):
                 problems.append(f"❌ {inv}: Assigned {prod} but no koyla keyword in text!")
         # Flag 2: ambiguous — only flag if confidence is AMBIGUOUS and it's not a known single-match
         if conf == "AMBIGUOUS" and prod not in ["MIXER WIRE", "521 = 5PC", "MY 14x16", "MY 17x22",
-                "MY 11x13", "PRESTIGE 8L", "626 = 5PC", "K ½ KG", "CAPACITOR 20MFD", "VINOD 3L",
+                "MY 11x13", "PRESTIGE 8L", "626 = 5PC", "K ½ KG", "CAPACITOR 20MFD", "BLUE VINOD 3L",
                 "MIXER COUPLER", "MISC", "CAPACITOR 12.5MFD", "SILICON VINOD 3L",
                 "MY 13x14 + MY 14x16", "SALT 900g", "K-100", "K-50", "YELLOW - 30", "YELLOW - 50",
                 "YELLOW - 100", "POPULAR 4/5", "2KG SALT", "CAPACITOR 3.15MFD", "27 A = 2PC",
@@ -792,33 +840,33 @@ SORT_ORDER = [
     'K-30', 'K-50', 'K-60', 'K-100', 'K 2KG',
     '12 CLIPS', '36 STEEL CLIPS', '18 STEEL CLIPS',
     'K-1KG', 'K-1KG', 'K ½ KG',
-    '77', 'STAHL 5L', 'STAHL 3L', 'SILICON 77', 'SILICON 777',
+    'SINGLE 7', '77', 'STAHL 1.5L', 'STAHL 5L', 'STAHL 3L', 'SILICON 77', 'SILICON 777', 'SILICON PP2&3',
     'PRESTIGE HANDI 2L', 'PRESTIGE 4L', 'PRESTIGE 8L', 'PRESTIGE TRIPLY 3L', 'PRESTIGE TRIPLY 5L',
-    'POPULAR 4/5', '1.5 LITER INNER LID 2 PC',
+    'POPULAR 4/5', '1.5 LITER INNER LID 2 PC', 'HAWKIN SMALL',
     'SURYA 3L', 'SURYA 4-5L',
     '77', 'BUTTERFLY SILICON 2-3L', 'BUTTERFLY SILICON 5L',
     'STAHL 5L', 'STAHL 3L',
-    '777', 'VINOD 5L', 'HANDI VINOD 3.5L', 'VINOD HANDI 1.5L', 'VINOD HANDI 2.5L', 'VINOD 3L', 'SILICON VINOD 3L',
+    '777', 'BLUE VINOD 5L', 'HANDI VINOD 3.5L', 'VINOD HANDI 1.5L', 'VINOD HANDI 2.5L', 'BLUE VINOD 3L', 'SILICON VINOD 3L', 'SILICON VINOD 5L',
     'TSB 6x7', 'TSB 8.5x11', 'TSB 10x13', 'TSB 14x17',
     'NSB 6x8', 'NSB 8.5x11', 'NSB 10x13', 'NSB 12x15', 'NSB 14x18', 'NSB 16x20',
-    'S- 6x8 - 50PC', 'S- 6.5x8 = PC', 'S- 7x10 = PC', 'S- 7x10 - 50PC', 'S- 8x10 = PC',
+    'S- 6x8 - 50PC', 'S- 6.5x8 = PC', 'S- 6.5x8 = 100PC', 'S- 6.5x9 = 100PC', 'S- 7x10 = PC', 'S- 7x10 - 50PC', 'S- 8x10 = PC',
     'S- 8x11 = PC', 'S- 8x12 = PC',
     'S- 8x10 = 100PC', 'S- 10x12 = PC', 'S- 10x14 - 50PC', 'SNAP DEAL 14.5x17', 'SNAP DEAL 7X7', 'S- 12x14 = PC', 'S- 12x16 = PC',
     'S- 13x14 = PC', 'S- 14x17 - 50PC', 'S- 14x18 = PC', 'S- 15x19 = PC',
     'S- 18x23 - 50PC', 'S- 18x23 = PC',
-    'AMAZON 6x8 - 100PC', 'AMAZON 10x12', 'AMAZON 11x13', '6x8 = PC', 'AJO TAPE 12PC', 'AJO 13x17', 'ZIP BAG 5X6',
+    'AMAZON 6x8 - 100PC', 'AMAZON 10x12', 'AMAZON 11x13', '6x8 = PC', 'AJO TAPE 12PC', 'AJO 13x17', 'ZIP BAG 5X6', 'AJO 10x12',
     'MY 8x11', 'MY 11x13', 'MY 11x13 - 50PC', 'MY 11x13 + MY 14x16',
-    'MY 13x14', 'MY 13x14 + MY 14x16', 'MY 14x16', 'MY 14x16 + MY 17x22', 'MY 17x22',
+    'MY 13x14', 'MY 13x14 + MY 14x16', 'MY 14x16', 'MY 14x16 + MY 17x22', 'MY 17x22', 'MY 17x21',
     'MILK BAG 6X9', 'SEAL - 100PC',
-    '27 A = 2PC', '27 A = 5PC', '23 A = 5PC', '23 A = 5PC', '23 A = 2PC', 'LR41 = 4PC', 'LR41 = 25PC', '1130 = 4PC', '1130 = 25PC', '416 = 5PC', 'SR936 = 5PC',
+    '27 A = 2PC', '27 A = 5PC', '23 A = 5PC', '23 A = 5PC', '23 A = 2PC', 'LR41 = 4PC', 'LR41 = 25PC', 'LR41 = 100PC', '1130 = 4PC', '1130 = 25PC', '416 = 5PC', 'SR936 = 5PC',
     'LR41 = 10PC', 'LR44 = 50PC', 'LR44 = 25PC', '521 = 5PC', '521 = 2PC', '521 = 2PC + 626 = 5PC',
-    '626 = 2PC', '626 = 5PC', '1632 = 2PC', '1616 = 2PC', '721 = 2PC', '916 = 2PC', '920 = 2PC', '927 = 4PC', '927 = 2PC',
-    '1620 = 2PC', '2032 = 2PC', '2430 = 2PC',
+    '626 = 2PC', '621 = 3PC', '621 = 5PC', '626 = 5PC', '1632 = 2PC', '1616 = 2PC', '721 = 2PC', '916 = 2PC', '920 = 2PC', '927 = 4PC', '927 = 2PC',
+    '1620 = 2PC', '2032 = 2PC', '2430 = 1PC', '2430 = 2PC',
     'B- 5FT = PC', 'B- 6FT = PC', 'B- 8FT = PC', 'B- 10FT = PC', 'B- 10FT - 2PC', 'B- 12FT = PC',
     'B-12-1PC', 'B-12-2PC', 'B- 12FT + 15FT', 'B- 15FT = PC', 'B- 15FT - 2PC',
     'B-6-4PC', 'MULTI - 6 - 5FT', 'MULTI - 2 - 7FT', 'MULTI - 6 - 6PC', 'MULTI - 2 - 10FT', 'MULTI - 6 - 10FT', 'MULTI - 10FT - 4PC',
     'MULTI - 6 - 15FT', 'MULTI - 3M - 2PC', 'MULTI - 6FT - 2PC',
-    'IRON CORD', 'MIXER WIRE', 'FLIPKART TAPE', 'YELLOW VASTU TAPE',
+    'IRON CORD', 'MIXER WIRE', 'FLIPKART TAPE', 'FLIPKART TAPE - 6PC', 'YELLOW VASTU TAPE',
     'CAPACITOR 2.5MFD', 'CAPACITOR 3.15MFD', 'CAPACITOR 4MFD',
     'CAPACITOR 6MFD', 'CAPACITOR 8MFD', 'CAPACITOR 12.5MFD', 'CAPACITOR 15MFD', 'CAPACITOR 20MFD',
     'CAPACITOR 36MFD', 'CAPACITOR 25MFD',
@@ -827,7 +875,7 @@ SORT_ORDER = [
     'WA', 'GAS PIPE', 'LL-2 PC', 'PLUMBER LONGLIFE', 'FTA - 4PC', '3PIN PLUG', 'SAFETY VALVE',
     'ADAPTER HOLDER', 'KAPOOR DANI', 'WHITE STRING', 'ROSE GOLD LIGHTER',
     'BONDI JAHARA', 'MIXER COUPLER', 'SQUARE SHOWER', 'THERMAL ROLL',
-    'FTA', 'HALF TURN SPINDLE', 'MARLEX 11 LTR', 'GARBAGE BAG', 'BRUSH', 'INDIAN FLAG', 'PVC TOILET', 'JIGGER SET', 'POUCH', 'MISC', 'UNCLASSIFIED',
+    'FTA', 'HALF TURN SPINDLE', 'MARLEX 3L', 'MARLEX 11 LTR', 'GARBAGE BAG', 'BRUSH', 'INDIAN FLAG', 'PVC TOILET', 'JIGGER SET', 'POUCH', 'MISC', 'UNCLASSIFIED',
 ]
 
 
