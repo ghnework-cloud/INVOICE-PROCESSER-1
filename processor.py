@@ -650,6 +650,14 @@ ASIN_OVERRIDE = {
     "b0hqcdqbgb": "SINGLE 7",
     "b0gd6k9hns": "STAHL 1.5L",
     "b0fxy1h2r6": "MARLEX 3L",
+    "b0f6yrncgh": "1130 = 10PC",
+    "b0f6yrp87x": "1130 = 4PC",
+    "b0h2vfhrj2": "SILICON 77",
+    "b0f1y28tbv": "YELLOW - 50",
+    "b0ffmd9w36": "YELLOW - 100",
+    "b0f4pcgjpb": "K-60",
+    "b0fdggd8lv": "YELLOW - 50",
+    "b0fcymq8b3": "EPSOM SALT",
 }
 
 
@@ -835,7 +843,7 @@ def double_check(groups):
 
 SORT_ORDER = [
     'C-1/2 KG', 'C- 1KG', 'C- 2KG',
-    'SALT 900g', 'SALT 990g', 'SALT 900g/990g', '2KG SALT',
+    'SALT 900g', 'SALT 990g', 'SALT 900g/990g', '2KG SALT', 'EPSOM SALT',
     'AFANDI 96', 'YELLOW - 30', 'YELLOW - 50', 'YELLOW - 100',
     'K-30', 'K-50', 'K-60', 'K-100', 'K 2KG',
     '12 CLIPS', '36 STEEL CLIPS', '18 STEEL CLIPS',
@@ -858,7 +866,7 @@ SORT_ORDER = [
     'MY 8x11', 'MY 11x13', 'MY 11x13 - 50PC', 'MY 11x13 + MY 14x16',
     'MY 13x14', 'MY 13x14 + MY 14x16', 'MY 14x16', 'MY 14x16 + MY 17x22', 'MY 17x22', 'MY 17x21',
     'MILK BAG 6X9', 'SEAL - 100PC',
-    '27 A = 2PC', '27 A = 5PC', '23 A = 5PC', '23 A = 5PC', '23 A = 2PC', 'LR41 = 4PC', 'LR41 = 25PC', 'LR41 = 100PC', '1130 = 4PC', '1130 = 25PC', '416 = 5PC', 'SR936 = 5PC',
+    '27 A = 2PC', '27 A = 5PC', '23 A = 5PC', '23 A = 5PC', '23 A = 2PC', 'LR41 = 4PC', 'LR41 = 25PC', 'LR41 = 100PC', '1130 = 4PC', '1130 = 25PC', '1130 = 10PC', '416 = 5PC', 'SR936 = 5PC',
     'LR41 = 10PC', 'LR44 = 50PC', 'LR44 = 25PC', '521 = 5PC', '521 = 2PC', '521 = 2PC + 626 = 5PC',
     '626 = 2PC', '621 = 3PC', '621 = 5PC', '626 = 5PC', '1632 = 2PC', '1616 = 2PC', '721 = 2PC', '916 = 2PC', '920 = 2PC', '927 = 4PC', '927 = 2PC',
     '1620 = 2PC', '2032 = 2PC', '2430 = 1PC', '2430 = 2PC',
