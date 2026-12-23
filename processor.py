@@ -671,6 +671,8 @@ ASIN_OVERRIDE = {
     "b0hqd7wtvk": "BLUE VINOD 3L",
     "b0f92fszls": "POPULAR 4/5",
     "b0hqdlppmq": "BLUE VINOD 3L",
+    "b0hqcmstcs": "SILICON VINOD 3L",
+    "b0dz2j3yjr": "LR44 = 100PC",
 }
 
 
@@ -880,7 +882,7 @@ SORT_ORDER = [
     'MY 13x14', 'MY 13x14 + MY 14x16', 'MY 14x16', 'MY 14x16 + MY 17x22', 'MY 17x22', 'MY 17x21',
     'MILK BAG 6X9', 'SEAL - 100PC',
     '27 A = 2PC', '27 A = 5PC', '23 A = 5PC', '23 A = 5PC', '23 A = 2PC', 'LR41 = 4PC', 'LR41 = 25PC', 'LR41 = 100PC', '1130 = 4PC', '1130 = 25PC', '1130 = 10PC', '416 = 5PC', 'SR936 = 5PC',
-    'LR41 = 10PC', 'LR44 = 50PC', 'LR44 = 25PC', '521 = 5PC', '521 = 2PC', '521 = 2PC + 626 = 5PC',
+    'LR41 = 10PC', 'LR44 = 50PC', 'LR44 = 25PC', 'LR44 = 100PC', '521 = 5PC', '521 = 2PC', '521 = 2PC + 626 = 5PC',
     '626 = 2PC', '621 = 3PC', '621 = 5PC', '626 = 5PC', '1632 = 2PC', '1616 = 2PC', '721 = 2PC', '916 = 2PC', '920 = 2PC', '927 = 4PC', '927 = 2PC',
     '1620 = 2PC', '2032 = 2PC', '2430 = 1PC', '2430 = 2PC',
     'B- 5FT = PC', 'B- 6FT = PC', 'B- 8FT = PC', 'B- 10FT = PC', 'B- 10FT - 2PC', 'B- 12FT = PC',
