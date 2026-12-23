@@ -662,6 +662,15 @@ ASIN_OVERRIDE = {
     "b0hqcn2wpc": "BLUE VINOD 3L",
     "b0dsl24wfl": "MY 10x12 = 100PC",
     "b0dsl42wgs": "MY 11x13 = 100PC",
+    "b0dsl7lyj6": "FITKIRI",
+    "b0f6v48kkk": "C- 1KG",
+    "b0dnmmnd4n": "MEESHO 8x10 = 100",
+    "b0hfc6dnlv": "MY 11x14 = 100PC",
+    "b0f9kv76nf": "K-30",
+    "b0dthz1p19": "CAPACITOR 36MFD",
+    "b0hqd7wtvk": "BLUE VINOD 3L",
+    "b0f92fszls": "POPULAR 4/5",
+    "b0hqdlppmq": "BLUE VINOD 3L",
 }
 
 
@@ -846,7 +855,7 @@ def double_check(groups):
 
 
 SORT_ORDER = [
-    'C-1/2 KG', 'C- 1KG', 'C- 2KG',
+    'C-1/2 KG', 'C- 1KG', 'C- 2KG', 'FITKIRI',
     'SALT 900g', 'SALT 990g', 'SALT 900g/990g', '2KG SALT', 'EPSOM SALT',
     'AFANDI 96', 'YELLOW - 30', 'YELLOW - 50', 'YELLOW - 100',
     'K-30', 'K-50', 'K-60', 'K-100', 'K-5KG', 'K 2KG',
@@ -867,7 +876,7 @@ SORT_ORDER = [
     'S- 13x14 = PC', 'S- 14x17 - 50PC', 'S- 14x18 = PC', 'S- 15x19 = PC',
     'S- 18x23 - 50PC', 'S- 18x23 = PC',
     'AMAZON 6x8 - 100PC', 'AMAZON 10x12', 'AMAZON 11x13', '6x8 = PC', 'AJO TAPE 12PC', 'AJO 13x17', 'ZIP BAG 5X6', 'AJO 10x12',
-    'MY 8x11', 'MY 10x12 = 100PC', 'MY 11x13', 'MY 11x13 = 100PC', 'MY 11x13 - 50PC', 'MY 11x13 + MY 14x16',
+    'MY 8x11', 'MEESHO 8x10 = 100', 'MY 10x12 = 100PC', 'MY 11x13', 'MY 11x13 = 100PC', 'MY 11x14 = 100PC', 'MY 11x13 - 50PC', 'MY 11x13 + MY 14x16',
     'MY 13x14', 'MY 13x14 + MY 14x16', 'MY 14x16', 'MY 14x16 + MY 17x22', 'MY 17x22', 'MY 17x21',
     'MILK BAG 6X9', 'SEAL - 100PC',
     '27 A = 2PC', '27 A = 5PC', '23 A = 5PC', '23 A = 5PC', '23 A = 2PC', 'LR41 = 4PC', 'LR41 = 25PC', 'LR41 = 100PC', '1130 = 4PC', '1130 = 25PC', '1130 = 10PC', '416 = 5PC', 'SR936 = 5PC',
